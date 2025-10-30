@@ -1,0 +1,24 @@
+citHeader("To cite RootscanR in publications use:")
+
+bibentry(
+  bibtype  = "Article",
+  title    = "Stitching root scans and extracting depth layer information -- a workflow and practical examples",
+  author   = c(person("Sophie","Kersting"),
+               person("Linda","Knüver"),
+               person("Mareike","Fischer")),
+  journal = "arXiv e-prints",
+  archivePrefix = "arXiv",
+  eid     = "arXiv:????.????",
+  eprint  = "????.????",
+  year    = "202?"
+)
+
+bibentry(
+  bibtype  = "Manual",
+  title    = "RootscanR: Stitching and Analyzing Root Scans",
+  author   = c(person("Sophie","Kersting"),
+               person("Linda","Knüver"),
+               person("Mareike","Fischer")),
+  year     = "2025"
+)
+
